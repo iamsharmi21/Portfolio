@@ -1,0 +1,12 @@
+.footer{
+    color: white;
+    background-color: #222222;
+}
+
+@media(max-width:430px){
+    .contacts{
+        flex-direction: column;
+        align-items: center;
+        gap: 5px !important;
+    }
+}
